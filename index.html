@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ohana Korean Grill | College Station, TX — Mockup</title>
+<meta name="description" content="Ohana Korean Grill, a Korean restaurant at 2501 Texas Ave S, College Station, TX. Dine in or take away.">
+<meta name="robots" content="noindex, nofollow">
+<!-- Production fonts: https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;800&display=swap -->
+<style>@font-face{font-family:"Black Han Sans";src:url("fonts/BlackHanSans-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Noto Sans KR";src:url("fonts/NotoSansKR-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Noto Sans KR";src:url("fonts/NotoSansKR-Medium.ttf") format("truetype");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Noto Sans KR";src:url("fonts/NotoSansKR-Bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Noto Sans KR";src:url("fonts/NotoSansKR-ExtraBold.ttf") format("truetype");font-weight:800;font-style:normal;font-display:swap}
+.call-long{display:none}
+@media(min-width:768px){.call-short{display:none}.call-long{display:inline}}
+.mobile-panel :focus-visible{outline-color:var(--navy)!important}
+@media(min-width:768px) and (max-width:1023px){.quick a>.icon{display:none}}
+
+:root{
+ --navy:#0B3D3A; --navy2:#0F4F4A; --red:#C41E3A; --red-deep:#9B1528; --teal:#10B094; --brand-green:#2E9B3C;
+ --cream:#FFF8EC; --cream2:#F5E7CD; --paper:#FFFCF4; --gold:#F2C45C;
+ --muted:#3E4B63; --muted-dark:#CFD6E5;
+ --display:"Black Han Sans","Noto Sans KR",sans-serif;
+ --body:"Noto Sans KR",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{font-family:var(--body);font-size:16px;line-height:1.6;background:var(--cream);color:var(--navy);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:4px}
+button{font:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.04;letter-spacing:.005em}
+ul,ol{list-style:none}
+address{font-style:normal}
+.wrap{width:100%;max-width:1360px;margin:0 auto;padding-inline:18px}
+.skip{position:absolute;left:12px;top:-100px;z-index:100;background:var(--gold);color:var(--navy);padding:10px 16px;border-radius:10px}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px;box-shadow:0 0 0 2px var(--gold)}
+.dark :focus-visible,.header :focus-visible{outline-color:var(--gold);box-shadow:none}
+.redzone :focus-visible{outline-color:var(--navy)}
+svg.icon{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.header{position:sticky;top:0;z-index:50;background:var(--navy);color:var(--cream);border-bottom:1px solid rgba(255,245,227,.16)}
+.header-inner{height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
+.brand-mark{width:42px;height:42px;border-radius:50%;background:var(--red);color:var(--navy);display:grid;place-items:center;transform:rotate(-8deg)}
+.brand-mark svg{width:27px;height:27px}
+.brand-name{display:block;font:400 27px/.9 var(--display);letter-spacing:.02em;text-transform:uppercase}
+.brand-sub{display:block;font-size:10px;line-height:1.3;font-weight:700;letter-spacing:.16em;color:var(--gold);text-transform:uppercase;margin-top:3px}
+.header-actions{display:flex;align-items:center;gap:8px}
+.desktop-nav{display:none}
+.mobile-nav{position:relative}
+.mobile-nav summary{list-style:none;cursor:pointer;width:44px;height:44px;border:1.5px solid rgba(255,245,227,.65);border-radius:50%;display:grid;place-items:center}
+.mobile-nav summary::-webkit-details-marker{display:none}
+.mobile-panel{position:absolute;right:0;top:56px;width:min(86vw,320px);background:var(--cream);color:var(--navy);padding:12px;border-radius:22px;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.mobile-panel a{display:flex;align-items:center;min-height:48px;padding:8px 14px;text-decoration:none;font-weight:700;border-bottom:1px solid rgba(16,29,56,.14)}
+.mobile-panel a:last-child{border:0}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:10px 20px;border-radius:999px;border:2px solid transparent;text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;text-align:center;transition:transform .15s,background .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(1px)}
+.btn-red{background:var(--red);color:var(--navy)}
+.btn-red:hover{background:var(--gold)}
+.btn-navy{background:var(--navy);color:var(--cream)}
+.btn-navy:hover{background:var(--navy2);box-shadow:0 0 0 2px var(--navy)}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:var(--cream)}
+.btn-cream{background:var(--cream);color:var(--navy)}
+.btn-cream:hover{background:var(--gold)}
+.btn-line{border-color:currentColor;background:transparent;color:inherit}
+.btn-line:hover{background:rgba(255,245,227,.12)}
+.header-call{min-height:44px;padding:6px 15px;font-size:14px}
+
+.hero{background:var(--navy);color:var(--cream);padding:28px 0 0;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:580px;height:580px;border:1px solid rgba(242,196,92,.13);border-radius:50%;top:-280px;right:-260px;box-shadow:0 0 0 45px rgba(16,29,56,0),0 0 0 46px rgba(242,196,92,.09),0 0 0 92px rgba(16,29,56,0),0 0 0 93px rgba(242,196,92,.07);pointer-events:none}
+.hero .wrap{position:relative}
+.hero-top{text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;line-height:1.3;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.hero .eyebrow{background:var(--gold);color:var(--navy);padding:7px 13px;border-radius:999px;transform:rotate(-2deg)}
+.hero h1{margin-top:16px;text-transform:uppercase;line-height:.83;letter-spacing:-.005em}
+.hero h1 .h-main{display:block;font-size:112px;color:var(--cream);letter-spacing:.015em}
+.hero h1 .h-sub{display:flex;align-items:center;justify-content:center;gap:12px;font-size:38px;line-height:1.05;color:var(--red);margin-top:7px}
+.hero h1 .h-sub:before,.hero h1 .h-sub:after{content:"";height:3px;width:28px;background:var(--gold);border-radius:3px}
+.hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0 24px}
+.hero-actions .btn{padding-inline:8px;font-size:14px}
+.hero-actions .btn svg{width:17px;height:17px}
+
+.mosaic{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:145px;gap:10px;padding-bottom:28px}
+.tile{position:relative;overflow:hidden;border-radius:24px 24px 8px 24px;background:var(--navy2);margin:0}
+.tile:nth-child(even){border-radius:8px 24px 24px 24px}
+.tile img{width:100%;height:100%;object-fit:cover}
+.tile figcaption{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);background:var(--cream);color:var(--navy);padding:5px 10px;border-radius:999px;font-size:12px;font-weight:700;line-height:1.25}
+.tile-main{grid-column:1/-1;grid-row:span 2;border-radius:32px}
+.tile-main img{object-position:43% 50%}
+.sticker{position:absolute;right:12px;top:14px;width:112px;height:112px;border-radius:50%;background:var(--gold);color:var(--navy);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(10deg);font-size:12px;line-height:1.15;font-weight:800;padding:10px;box-shadow:4px 5px 0 var(--navy)}
+.sticker strong{font:400 30px/1 var(--display);margin:3px 0}
+.t-extra{display:none}
+
+.ribbon{background:var(--red);color:var(--navy);overflow:hidden;border-block:0}
+.ribbon ul{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 16px;padding:13px 18px;font:400 19px/1.2 var(--display);text-transform:uppercase}
+.ribbon li{display:flex;align-items:center;gap:16px}
+.ribbon li:after{content:"";width:7px;height:7px;background:var(--navy);transform:rotate(45deg);display:inline-block}
+.ribbon li:last-child:after{display:none}
+
+.quick{padding:24px 0 0}
+.quick-grid{display:grid;gap:10px}
+.quick a{display:flex;align-items:center;gap:14px;background:var(--paper);border:1.5px solid var(--navy);border-radius:20px;padding:14px 16px;text-decoration:none;min-height:72px}
+.quick .qicon{width:42px;height:42px;border-radius:50%;background:var(--cream2);display:grid;place-items:center;flex:none}
+.quick small{display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--red-deep);line-height:1.3}
+.quick strong{display:block;font-size:15px;line-height:1.4;font-weight:700}
+.quick .qtext{flex:1;min-width:0}
+.quick .arrow{width:18px;height:18px}
+
+section{scroll-margin-top:80px}
+.section{padding:64px 0}
+.section-head{margin-bottom:28px}
+.kicker{display:inline-block;font-size:12px;line-height:1.3;letter-spacing:.12em;text-transform:uppercase;font-weight:800;margin-bottom:10px}
+h2{font-size:46px;line-height:.98;text-transform:uppercase}
+.section-head p+h2,.section-head .kicker+h2{margin-bottom:12px}
+.lead{font-size:16px;line-height:1.65;max-width:620px}
+
+.share{background:var(--red);color:var(--navy);margin-top:48px;border-radius:36px 36px 0 0}
+.share .kicker{background:var(--navy);color:var(--gold);padding:6px 12px;border-radius:999px}
+.feature{display:grid;gap:18px}
+.bbq{background:var(--navy);color:var(--cream);border-radius:28px;overflow:hidden;box-shadow:5px 6px 0 var(--cream)}
+.bbq .bbq-photo{height:220px;overflow:hidden}
+.bbq img{width:100%;height:100%;object-fit:cover}
+.bbq-body{padding:22px}
+.combo{background:var(--gold);color:var(--navy);border-radius:28px;padding:24px 22px;box-shadow:5px 6px 0 var(--navy);position:relative}
+.feature h3{font-size:40px;text-transform:uppercase;line-height:1}
+.price-big{font:400 40px/1 var(--display);white-space:nowrap}
+.feature-line{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.ko{font-family:var(--body);font-weight:500}
+.feature .ko{display:block;font-size:15px;margin:8px 0}
+.feature p.desc{font-size:16px;margin-top:10px}
+.combo-list{margin-top:18px;display:grid;gap:8px}
+.combo-list li{background:rgba(255,245,227,.72);border-radius:14px;padding:10px 14px;font-weight:700;display:flex;align-items:center;gap:10px}
+.combo-list li span{width:26px;height:26px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-size:12px;flex:none}
+
+.shared-sub{margin-top:40px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px;margin-bottom:18px}
+.shared-sub h3{font-size:32px;text-transform:uppercase}
+.shared-sub p{font-weight:700;font-size:15px}
+.shared-grid{display:grid;gap:12px}
+.shared-card{background:var(--cream);border-radius:22px;padding:14px;display:grid;grid-template-columns:92px 1fr;gap:14px;align-items:center}
+.shared-card img,.shared-mono{width:92px;height:112px;border-radius:18px;object-fit:cover}
+.shared-mono{background:var(--navy);color:var(--gold);display:grid;place-items:center;font:400 23px/1.2 var(--display);text-align:center;padding:6px}
+.shared-card h4{font:400 24px/1.05 var(--display);text-transform:uppercase}
+.shared-price{font-weight:800;font-size:18px;margin-top:5px;color:var(--red-deep)}
+.shared-card p.desc{grid-column:1/-1;font-size:14px;line-height:1.5;color:var(--muted)}
+.group-note{margin-top:22px;border-top:1.5px solid var(--navy);padding-top:16px;font-size:14px;font-weight:500;display:flex;flex-direction:column;gap:12px}
+
+.menu{background:var(--cream)}
+.menu-head .kicker,.visit .kicker{color:var(--red-deep)}
+.menu-note{font-size:14px;color:var(--muted);margin-top:10px}
+.menu-note a,.textlink{font-weight:700;color:var(--red-deep)}
+.favorite{background:var(--navy);color:var(--cream);border-radius:28px;padding:22px;margin:0 0 28px;display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center}
+.favorite img{width:96px;height:96px;object-fit:cover;object-position:43% 50%;border-radius:50%;border:3px solid var(--gold)}
+.favorite .kicker{color:var(--gold);margin-bottom:4px}
+.favorite blockquote{font:400 23px/1.15 var(--display);text-transform:uppercase}
+.favorite p{font-size:13px;line-height:1.45;margin-top:7px;color:var(--muted-dark)}
+
+.cats{display:flex;gap:8px;overflow-x:auto;padding:10px 18px;margin:0 -18px 30px;scrollbar-width:thin;position:sticky;top:68px;z-index:20;background:var(--cream);border-bottom:1px solid rgba(16,29,56,.15)}
+.cats a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border-radius:999px;border:1.5px solid var(--navy);text-decoration:none;font-size:14px;font-weight:700;line-height:1.2;background:transparent}
+.cats a:hover,.cats a.active{background:var(--navy);color:var(--cream)}
+.menu-cat{scroll-margin-top:145px;margin-bottom:46px}
+.cat-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.cat-head h3{font-size:34px;text-transform:uppercase;line-height:1.05}
+.cat-head:after{content:"";height:2px;background:var(--navy);flex:1;min-width:12px}
+.dishes{display:grid;gap:12px}
+.dish{background:var(--paper);border:1px solid rgba(16,29,56,.13);border-radius:22px;overflow:hidden;display:grid;grid-template-columns:104px minmax(0,1fr);min-width:0}
+.dish.has-photo .dish-img{position:relative;overflow:hidden;background:var(--cream2);min-height:100%}
+.dish-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo-label{position:absolute;left:4px;right:4px;bottom:5px;background:var(--navy);color:var(--cream);font-size:10px;line-height:1.2;padding:4px 5px;border-radius:7px;text-align:center;font-weight:500}
+.dish-body{padding:15px 14px 15px 14px;min-width:0}
+.dish.no-photo{grid-template-columns:1fr;background:var(--cream2);border-color:transparent}
+.dish h4{font:700 16px/1.3 var(--body);overflow-wrap:break-word}
+.dish-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.dish .price{font-weight:800;font-size:16px;line-height:1.3;color:var(--red-deep);white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish .ko{font-size:13px;line-height:1.5;color:var(--red-deep);display:block;margin-top:2px}
+.dish .desc{font-size:14px;line-height:1.5;color:var(--muted);margin-top:6px;overflow-wrap:break-word}
+.variants{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.variants li{font-size:12px;line-height:1.3;background:var(--cream2);border-radius:8px;padding:4px 7px;color:var(--navy)}
+.variants b{font-weight:800;white-space:nowrap}
+.menu-notes{background:var(--navy);color:var(--cream);border-radius:28px;padding:24px 20px;margin-top:10px}
+.menu-notes h3{font-size:28px;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.menu-notes ul{display:grid;gap:8px;font-size:15px}
+.menu-notes .btn{margin-top:18px}
+
+.story{background:var(--navy);color:var(--cream);position:relative;overflow:hidden}
+.story .kicker{color:var(--gold)}
+.story-grid{display:grid;gap:32px}
+.story-visual{position:relative;padding:0 8px 14px 0}
+.story-visual img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 43%;border-radius:180px 180px 24px 24px;border:4px solid var(--gold)}
+.story-visual figcaption{margin-top:10px;font-size:13px;color:var(--muted-dark)}
+.story h2{color:var(--gold)}
+.story blockquote{margin-top:22px}
+.story blockquote p{font-size:17px;line-height:1.7}
+.story blockquote p+p{margin-top:16px}
+.story blockquote p:first-child{font-size:21px;line-height:1.5;font-weight:500}
+.story .source{font-size:13px;color:var(--muted-dark);margin-top:14px}
+.story .source a{color:var(--gold)}
+.story-fb{margin-top:24px;padding:18px 20px;background:var(--navy2);border-radius:20px;font-size:16px}
+.story-fb cite{display:block;font-style:normal;font-size:13px;color:var(--muted-dark);margin-top:8px}
+
+.placeholder{display:block;border:1.5px dashed currentColor;border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.5;margin-top:16px}
+.placeholder b{font-weight:800;letter-spacing:.04em}
+.story .placeholder{color:var(--muted-dark)}
+
+.visit{background:var(--cream)}
+.store-mini{display:none}
+.visit-card{background:var(--navy);color:var(--cream);border-radius:32px;padding:18px;display:grid;gap:22px}
+.visit-info{padding:6px 2px 0}
+.visit-info h3{font-size:30px;text-transform:uppercase;margin-bottom:10px}
+.visit-info address{font-size:17px;line-height:1.6}
+.visit-actions{display:grid;gap:10px;margin-top:18px}
+.visit-actions .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.visit-actions .two .btn{padding-inline:8px;font-size:14px}
+.visit-hours{padding:0 2px}
+.visit-hours h3{font-size:30px;text-transform:uppercase;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.4}
+caption{text-align:left;color:var(--gold);font-size:13px;font-weight:700;margin-bottom:8px}
+th,td{padding:11px 8px;border-bottom:1px solid rgba(255,245,227,.18);text-align:left;vertical-align:top}
+th{font-weight:700;width:32%}
+td{text-align:right;font-variant-numeric:tabular-nums}
+td span{display:block;white-space:nowrap}
+td .pair{display:flex;justify-content:flex-end;gap:6px;flex-wrap:wrap}
+tr.today th,tr.today td{background:var(--navy2);color:var(--gold)}
+.visit-hours .placeholder{color:var(--muted-dark)}
+.map{position:relative;display:block;border-radius:22px;overflow:hidden;background:var(--cream2);min-height:260px}
+.map iframe{display:block;width:100%;height:280px;border:0;background:var(--cream2);min-height:260px}
+.map-caption{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--gold);color:var(--navy);padding:12px 16px;font-size:14px;font-weight:700;min-height:48px}
+
+.footer{background:var(--gold);color:var(--navy);padding:44px 0 26px}
+.footer-big{font:400 76px/.85 var(--display);text-transform:uppercase;letter-spacing:.01em}
+.footer-grid{display:grid;gap:22px;margin-top:28px;font-size:15px}
+.footer a{display:inline-flex;align-items:center;min-height:36px;font-weight:700}
+.footer h2{font:700 13px/1.4 var(--body);letter-spacing:.1em;margin-bottom:8px;text-transform:uppercase}
+.footer-bottom{border-top:1.5px solid var(--navy);margin-top:28px;padding-top:16px;font-size:12px;line-height:1.6;display:grid;gap:6px}
+
+@media(min-width:768px){
+ .wrap{padding-inline:32px}
+ .hero h1 .h-main{font-size:190px}
+ .hero h1 .h-sub{font-size:62px}
+ .hero-actions{display:flex;justify-content:center;gap:14px}
+ .hero-actions .btn{padding-inline:26px;font-size:16px}
+ .mosaic{grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:14px}
+ .tile-main{grid-column:span 2;grid-row:span 2}
+ .t-extra{display:block}
+ .mosaic .t-6{grid-column:span 1}
+ .quick-grid{grid-template-columns:repeat(3,1fr)}
+ .quick a{flex-direction:column;align-items:flex-start;gap:10px;padding:18px}
+ .quick .arrow{display:none}
+ .section{padding:88px 0}
+ h2{font-size:68px}
+ .lead{font-size:18px}
+ .feature{grid-template-columns:1fr 1fr}
+ .shared-grid{grid-template-columns:repeat(3,1fr);gap:16px}
+ .shared-card{grid-template-columns:1fr;align-items:start;padding:12px 12px 18px;gap:12px}
+ .shared-card img,.shared-mono{width:100%;height:180px}
+ .shared-card h4,.shared-price,.shared-card .shared-text{margin-inline:4px}
+ .shared-card p.desc{margin-inline:4px}
+ .dishes{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+ .dish{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+ .dish.has-photo .dish-img{aspect-ratio:16/10}
+ .dish-body{padding:18px}
+ .photo-label{left:auto;right:10px;bottom:10px;font-size:11px;padding:4px 9px;border-radius:999px}
+ .favorite{grid-template-columns:120px 1fr;padding:22px 28px;gap:24px}
+ .favorite img{width:120px;height:120px}
+ .favorite blockquote{font-size:30px}
+ .story-grid{grid-template-columns: .8fr 1.2fr;align-items:center;gap:40px}
+ .story-visual img{aspect-ratio:3/4;object-fit:cover}
+ .footer-grid{grid-template-columns:repeat(3,1fr)}
+ .footer-big{font-size:140px}
+ .cats{margin-inline:-32px;padding-inline:32px}
+ .group-note{flex-direction:row;justify-content:space-between;align-items:center}
+}
+
+@media(min-width:1024px){
+ .wrap{padding-inline:48px}
+ html{scroll-padding-top:100px}
+ .header-inner{height:84px}
+ .brand-mark{width:48px;height:48px}
+ .brand-name{font-size:32px}
+ .brand-sub{font-size:11px}
+ .desktop-nav{display:flex;align-items:center;gap:30px;margin-left:auto;margin-right:24px}
+ .desktop-nav a{text-decoration:none;font-weight:700;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+ .desktop-nav a:hover{color:var(--gold);text-decoration:underline}
+ .mobile-nav{display:none}
+ .header-call{padding-inline:20px;font-size:15px}
+ section{scroll-margin-top:100px}
+
+ .hero{padding-top:42px}
+ .hero h1{display:flex;justify-content:center;align-items:baseline;gap:24px;margin-top:18px;line-height:.9}
+ .hero h1 .h-main{font-size:172px}
+ .hero h1 .h-sub{font-size:90px;margin:0;gap:0}
+ .hero h1 .h-sub:before,.hero h1 .h-sub:after{display:none}
+ .hero-actions{margin:24px 0 34px}
+ .mosaic{grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:238px 238px;grid-auto-rows:0;gap:14px;padding-bottom:40px}
+ .tile{border-radius:30px 30px 10px 30px}
+ .tile:nth-child(even){border-radius:10px 30px 30px 30px}
+ .tile-main{grid-column:1/3;grid-row:1/3;border-radius:36px}
+ .tile figcaption{left:14px;bottom:14px;font-size:13px;padding:7px 12px}
+ .sticker{width:142px;height:142px;right:22px;top:22px;font-size:13px}
+ .sticker strong{font-size:38px}
+ .ribbon ul{font-size:27px;gap:28px;padding:16px 24px;flex-wrap:nowrap}
+ .ribbon li{gap:28px}
+
+ .quick{padding-top:32px}
+ .quick a{flex-direction:row;align-items:center;padding:18px 22px;gap:16px;border-radius:24px}
+ .quick .qicon{width:48px;height:48px}
+ .quick strong{font-size:16px}
+ .quick .arrow{display:block}
+
+ .section{padding:108px 0}
+ .share{margin-top:80px;border-radius:56px 56px 0 0}
+ h2{font-size:82px;line-height:.94}
+ .section-head{margin-bottom:40px}
+ .share-head{display:grid;grid-template-columns:1.2fr .8fr;align-items:end;gap:40px}
+ .kicker{font-size:13px}
+ .feature{grid-template-columns:1.15fr .85fr;gap:28px}
+ .bbq{display:grid;grid-template-columns:1fr;border-radius:34px}
+ .bbq{grid-template-columns:1fr 1fr}
+ .bbq .bbq-photo{height:auto;min-height:390px}
+ .bbq-body{padding:34px 28px;display:flex;flex-direction:column;justify-content:center}
+ .feature h3{font-size:52px}
+ .bbq .feature-line{flex-direction:column;gap:16px}
+ .combo{padding:36px;border-radius:34px}
+ .combo-list{margin-top:24px;gap:10px}
+ .shared-sub{margin-top:56px;margin-bottom:22px}
+ .shared-sub h3{font-size:42px}
+ .shared-card{display:grid;grid-template-columns:132px 1fr;grid-template-rows:auto 1fr;align-items:start;padding:16px;gap:10px 16px;border-radius:26px}
+ .shared-card img,.shared-mono{width:132px;height:132px;grid-row:1/3}
+ .shared-price{margin-top:6px}
+ .shared-card h4{font-size:26px}
+ .shared-card p.desc{grid-column:1/-1}
+ .group-note{font-size:15px}
+
+ .menu-head{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:50px}
+ .favorite{grid-template-columns:auto 1fr;padding:18px 28px 18px 18px;border-radius:999px}
+ .favorite img{width:100px;height:100px}
+ .cats{top:84px;margin-inline:0;padding-inline:0;justify-content:center;flex-wrap:wrap;overflow:visible;position:sticky}
+ .menu-cat{margin-bottom:58px}
+ .cat-head h3{font-size:44px}
+ .dishes{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+ .dish.has-photo .dish-img{aspect-ratio:4/3}
+ .dish h4{font-size:17px}
+ .drink-group{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+ .drink-panel{background:var(--paper);border:1px solid rgba(16,29,56,.13);border-radius:24px;padding:24px;margin-bottom:18px}
+ .drink-panel h3{font-size:30px;text-transform:uppercase;margin-bottom:10px}
+ .drink-wide{grid-column:1/-1}
+ .menu-notes{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px 30px;padding:32px 38px}
+ .menu-notes h3{grid-column:1/-1;margin:0}
+ .menu-notes .btn{margin:0}
+
+ .story-grid{grid-template-columns:440px 1fr;gap:90px}
+ .story-visual img{border-radius:240px 240px 28px 28px}
+ .story blockquote{max-width:740px}
+
+ .visit-head{display:flex;justify-content:space-between;align-items:end;gap:40px}
+ .visit-card{grid-template-columns:.8fr .9fr 1.1fr;padding:24px;gap:32px;border-radius:40px;align-items:start}
+ .visit-info,.visit-hours{padding:18px 8px}
+ .visit-card .map{align-self:stretch}
+ .map iframe{position:absolute;inset:0 0 48px 0;height:auto;min-height:0}
+ .map-caption{position:absolute;bottom:0;left:0;right:0}
+ th,td{padding:12px 8px;font-size:15px}
+ td .pair{display:block}
+ td .pair span{display:inline}
+ td .pair span+span:before{content:" / ";}
+
+ .footer{padding-top:64px}
+ .footer-top{display:flex;justify-content:space-between;align-items:end;gap:30px}
+ .footer-big{font-size:190px;line-height:.8}
+ .footer-grid{margin-top:44px}
+ .footer-bottom{display:flex;justify-content:space-between;gap:20px}
+}
+@media(min-width:768px) and (max-width:1023px){
+ .drink-group{display:grid;gap:0}
+}
+/* Drinks are compact lists inside panels */
+.drink-panel{background:var(--paper);border:1px solid rgba(16,29,56,.13);border-radius:24px;padding:22px 18px}
+.drink-group{display:grid;gap:14px}
+.drink-panel h3{font-size:29px;text-transform:uppercase;margin-bottom:8px}
+.drink-row{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid rgba(16,29,56,.13);font-size:15px;line-height:1.4}
+.drink-row:last-child{border-bottom:0}
+.drink-row strong{font-weight:700}
+.drink-row .price{font-weight:800;color:var(--red-deep);white-space:nowrap}
+.drink-row p{font-size:14px;color:var(--muted);margin-top:3px}
+.drink-sub{font-family:var(--body);font-size:14px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;margin:18px 0 2px;color:var(--navy)}
+.drink-sub:first-of-type{margin-top:8px}
+@media(min-width:1024px){
+ .drink-group{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+ .drink-panel{padding:26px;margin:0}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*:before,*:after{transition:none!important;animation:none!important}
+ .btn:hover{transform:none}
+}
+
+/* Refinements after screenshot review */
+h2{text-wrap:balance}
+.hero h1{max-width:100%}
+.hero h1 .h-sub{white-space:nowrap}
+.sticker{font-size:11px;padding:12px}
+.dish-top{flex-wrap:wrap;gap:2px 8px}
+.dish h4{overflow-wrap:anywhere;min-width:0}
+.ribbon ul{justify-content:center}
+.ribbon li:last-child{margin-right:0}
+
+@media(max-width:767px){
+ .hero h1 .h-main{font-size:96px}
+ .hero h1 .h-sub{font-size:34px}
+ .hero .eyebrow{margin-bottom:3px}
+ .favorite{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+ .favorite img{width:64px;height:64px}
+ .ribbon ul{gap:8px 12px;font-size:16px}
+ .ribbon li{gap:12px}
+}
+
+@media(min-width:768px) and (max-width:1023px){
+ .hero h1 .h-main{font-size:164px}
+}
+
+@media(min-width:1024px){
+ .hero h1{gap:22px}
+ .hero h1 .h-main{font-size:150px}
+ .hero h1 .h-sub{font-size:76px}
+ .sticker{font-size:12px;width:150px;height:150px;padding:16px}
+ .sticker strong{font-size:36px}
+ .quick strong{font-size:15px}
+ .menu-head{grid-template-columns:1.15fr .85fr}
+ .share-head{grid-template-columns:1.4fr .6fr}
+ .favorite blockquote{font-size:27px}
+
+ .dishes{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+ .dish{grid-template-columns:124px minmax(0,1fr);grid-template-rows:1fr}
+ .dish.has-photo .dish-img{aspect-ratio:auto;min-height:180px}
+ .dish.no-photo{grid-template-columns:1fr}
+ .dish-body{padding:16px}
+ .photo-label{left:6px;right:6px;bottom:6px;border-radius:8px;font-size:10px;line-height:1.2;padding:4px 5px;text-align:center}
+ .dish h4{font-size:16px}
+
+ td .pair{display:flex;flex-direction:column;align-items:flex-end;gap:0}
+ td .pair span+span:before{content:none}
+ .visit-card{grid-template-columns:.85fr .95fr 1fr}
+}
+.feature,.shared-grid,.dishes,.drink-group,.visit-card,.quick-grid,.story-grid{grid-template-columns:minmax(0,1fr)}
+.feature>*,.shared-grid>*{min-width:0}
+@media(max-width:767px){
+ .hero h1 .h-main{font-size:84px}
+}
+@media(min-width:768px){
+ .feature{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .shared-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .dishes{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .story-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+ .quick-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(min-width:1024px){
+ .feature{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+ .dishes{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .drink-group{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .visit-card{grid-template-columns:minmax(0,.85fr) minmax(0,.95fr) minmax(0,1fr)}
+ .story-grid{grid-template-columns:440px minmax(0,1fr)}
+}
+.hero .eyebrow{position:relative;z-index:2}
+.hero h1{margin-top:22px}
+@media(max-width:1023px){
+ .hero h1 .h-main{line-height:1;margin-top:0}
+}
+@media(min-width:1024px){
+ .hero h1{margin-top:26px;line-height:1}
+ .hero h1 .h-main{line-height:1}
+}
+.sticker{width:104px;height:104px;padding:8px;right:10px;top:10px}
+.sticker strong{font-size:25px}
+.sticker span{font-size:10px}
+@media(min-width:1024px){
+ .sticker{width:132px;height:132px;right:18px;top:18px;padding:10px}
+ .sticker strong{font-size:31px}
+ .sticker span{font-size:11px}
+ .dish.has-photo .dish-img img{object-position:center}
+}
+@media(max-width:767px){
+ .ribbon ul{font-size:14px;gap:6px 10px}
+ .ribbon li{gap:10px}
+ .ribbon li:nth-child(n+4){display:none}
+ .ribbon li:nth-child(3):after{display:none}
+}
+.visit-head{ 
+}
+@media(min-width:1024px){
+ .visit-head h2 br{display:none}
+}
+@media(min-width:1024px){
+
+}
+
+table{color:var(--cream)}
+td{color:var(--cream)}
+tr.today td{color:var(--gold)}
+@media(max-width:767px){
+ td .pair{flex-direction:column;align-items:flex-end;gap:0}
+ .map iframe{height:280px}
+ .dish{grid-template-columns:88px minmax(0,1fr)}
+ .dish.no-photo{grid-template-columns:minmax(0,1fr)}
+}
+@media(min-width:1024px){
+
+}
+.map-attribution{font-size:11px;font-weight:400}
+
+@media(max-width:767px){.desk-attr{display:none}}
+.map-caption{flex-wrap:wrap}
+
+@media(max-width:359px){
+ .wrap{padding-inline:14px}
+ .header-inner{gap:8px}
+ .brand-name{font-size:22px}
+ .brand-sub{letter-spacing:.1em;font-size:9px}
+ .header-call{padding-inline:10px;font-size:12px;min-height:40px}
+ .header-actions{gap:6px;max-width:100%}
+ .hero h1 .h-main{font-size:78px}
+ .hero h1 .h-sub{font-size:28px}
+ .price-big{font-size:30px}
+ .feature-line{flex-wrap:wrap}
+ .cats{margin-inline:-14px;padding-inline:14px}
+ .dish{grid-template-columns:84px minmax(0,1fr)}
+ .dish-body{padding:12px 10px}
+ .footer-big{font-size:58px}
+}
+
+.brand-logo{width:56px;height:56px;object-fit:contain;border-radius:12px;background:var(--cream);flex:none}
+.brand-text{display:flex;flex-direction:column}
+.brand-mark{display:none!important}
+.footer-logo{width:110px;height:auto;border-radius:14px;margin-bottom:12px;display:block}
+@media(min-width:1024px){.brand-logo{width:56px;height:56px}}
+.hero .eyebrow{background:var(--teal);color:#062824}
+.btn-red{background:var(--teal);color:#062824}
+.btn-red:hover{background:var(--gold)}
+.ribbon{background:var(--teal);color:#062824}
+.share{background:var(--teal);color:#062824}
+.quick small{color:var(--red-deep)}
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Ohana Korean Grill",
+  "servesCuisine": "Korean",
+  "telephone": "+1-979-680-9911",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2501 Texas Ave S, Ste D-102",
+    "addressLocality": "College Station",
+    "addressRegion": "TX",
+    "postalCode": "77840",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 30.6069629,
+    "longitude": -96.3063882
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "https://schema.org/Monday",
+        "https://schema.org/Tuesday",
+        "https://schema.org/Wednesday",
+        "https://schema.org/Thursday",
+        "https://schema.org/Friday",
+        "https://schema.org/Saturday"
+      ],
+      "opens": "11:00",
+      "closes": "14:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "https://schema.org/Monday",
+        "https://schema.org/Tuesday",
+        "https://schema.org/Wednesday",
+        "https://schema.org/Thursday",
+        "https://schema.org/Friday",
+        "https://schema.org/Saturday"
+      ],
+      "opens": "17:00",
+      "closes": "21:00"
+    }
+  ],
+  "hasMenu": "https://f77363ff-1235-4558-81b3-416e204c7948.filesusr.com/ugd/f269fb_daadcd8d45a84980a6d4e0e935648673.pdf",
+  "sameAs": [
+    "https://www.facebook.com/p/Ohana-Korean-Grill-100067915579430/"
+  ],
+  "image": [
+    "assets/wix-bimbimbap.jpg",
+    "assets/storefront.jpg"
+  ]
+}</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+ <div class="wrap header-inner">
+  <a class="brand" href="#top" aria-label="Ohana Korean Grill, home"><img class="brand-logo" src="assets/ohana-logo-on-cream.jpg" width="200" height="180" alt="Ohana Korean Grill logo"><span class="brand-text"><span class="brand-name">Ohana</span><span class="brand-sub">Korean Grill</span></span></a>
+  <nav class="desktop-nav" aria-label="Main"><a href="#share">BBQ &amp; Sharing</a><a href="#menu">Full Menu</a><a href="#story">Our Story</a><a href="#visit">Hours &amp; Location</a></nav>
+  <div class="header-actions">
+   <a class="btn btn-red header-call" href="tel:+19796809911" aria-label="Call Ohana Korean Grill at (979) 680-9911"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="call-short">Call</span><span class="call-long">(979) 680-9911</span></a>
+   <details class="mobile-nav"><summary aria-label="Open navigation menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav class="mobile-panel" aria-label="Mobile"><a href="#share">BBQ &amp; Sharing</a><a href="#menu">Full Menu</a><a href="#story">Our Story</a><a href="#visit">Hours &amp; Location</a></nav></details>
+  </div>
+ </div>
+</header>
+
+<main id="main">
+<section class="hero dark" id="top" aria-labelledby="hero-title">
+ <div class="wrap">
+  <div class="hero-top">
+   <span class="eyebrow">Welcome &amp; Enjoy! · College Station, TX</span>
+   <h1 id="hero-title"><span class="h-main">Ohana</span> <span class="h-sub">Korean Grill</span></h1>
+   <div class="hero-actions">
+    <a class="btn btn-red" href="tel:+19796809911"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="call-short">Call to order</span><span class="call-long">Call to order · (979) 680-9911</span></a>
+    <a class="btn btn-gold" href="#menu">See the full menu <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+   </div>
+  </div>
+  <div class="mosaic"><figure class="tile tile-main"><img src="assets/wix-bimbimbap.jpg" alt="Bibimbap with ground beef, vegetables, and a fried egg in a black stone bowl" fetchpriority="high"><div class="sticker"><span>Dolsot Bibimbap</span><strong>$16.99</strong><span>to $17.99</span></div><figcaption>Dolsot Bibimbap</figcaption></figure><figure class="tile "><img src="assets/menu/champong.jpg" alt="Spicy red noodle soup with shrimp and vegetables in a white bowl"><figcaption>Spicy Noodle Soup</figcaption></figure><figure class="tile "><img src="assets/menu/kimchi-stew.jpg" alt="Kimchi stew with tofu in a black bowl"><figcaption>Kimchi Stew</figcaption></figure><figure class="tile "><img src="assets/menu/black-bean-noodles.jpg" alt="Noodles with black bean sauce, egg, and vegetables"><figcaption>Black Bean Noodles</figcaption></figure><figure class="tile "><img src="assets/menu/seafood-pancake.jpg" alt="Sliced Korean seafood pancake"><figcaption>Seafood Pancake</figcaption></figure><figure class="tile t-extra"><img src="assets/menu/shrimp-tempura.jpg" alt="Fried shrimp tempura"><figcaption>Shrimp Tempura</figcaption></figure><figure class="tile t-extra"><img src="assets/menu/spicy-pork.jpg" alt="Spicy stir-fried pork"><figcaption>Spicy Pork</figcaption></figure></div>
+ </div>
+</section>
+
+<div class="ribbon redzone" aria-hidden="true"><ul><li>Dolsot Bibimbap</li><li>Korean BBQ</li><li>Noodles</li><li>Soups &amp; Stews</li><li>Shared Dishes</li></ul></div>
+
+<aside class="quick wrap" aria-label="Quick visit information">
+ <div class="quick-grid">
+  <a href="#visit"><span class="qicon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="qtext"><small>Dine in or take away</small><strong>Mon–Sat · 11 AM–2 PM, 5 PM–9 PM<br>Sunday closed</strong></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=Ohana+Korean+Grill%2C+2501+Texas+Ave+S%2C+College+Station%2C+TX+77840"><span class="qicon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span class="qtext"><small>Park Place Plaza</small><strong>2501 Texas Ave S, Ste D-102<br>College Station, TX 77840</strong></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <a href="tel:+19796809911"><span class="qicon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><span class="qtext"><small>Call Ohana Korean Grill</small><strong>(979) 680-9911</strong></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+ </div>
+</aside>
+
+<section class="section share redzone" id="share" aria-labelledby="share-title">
+ <div class="wrap">
+  <div class="section-head share-head">
+   <div><span class="kicker">Combo, BBQ &amp; shared dishes</span><h2 id="share-title">Bring everyone<br>to the table.</h2></div>
+   <p class="lead">“We are proud to offer a variety of traditional Korean dishes starting from Bibmbop [sic] to Korean BBQ.”</p>
+  </div>
+  <div class="feature">
+   <article class="bbq dark">
+    <div class="bbq-photo"><img src="assets/menu/beef-bbq.jpg" alt="Beef BBQ from Ohana Korean Grill"></div>
+    <div class="bbq-body">
+     <div class="feature-line"><h3>Beef BBQ</h3><span class="price-big" style="color:var(--gold)">$25.99</span></div>
+     <span class="ko" lang="ko" style="color:var(--gold)">LA 갈비</span>
+     <p class="desc">Grilled prime beef cut in thin slices across the bones with onions, and rice on the side.</p>
+    </div>
+   </article>
+   <article class="combo">
+    <div class="feature-line"><h3>Hot Combo<br>Sampler</h3><span class="price-big">$14.99</span></div>
+    <span class="ko" lang="ko">핫콤보</span>
+    <ul class="combo-list"><li><span>1</span>Fried chicken dumpling</li><li><span>2</span>Spicy veggie dumpling</li><li><span>3</span>Pork cutlet (Donkatsu)</li></ul>
+   </article>
+  </div>
+  <div class="shared-sub"><h3>Shared Dish</h3><p>Share dishes feed up to 2 people per dish.</p></div>
+  <div class="shared-grid"><article class="shared-card"><img src="assets/menu/sauteed-bulgogi.jpg" alt="Sauteed Bulgogi — photo from Ohana Korean Grill"><div class="shared-text"><h4>Sauteed Bulgogi</h4><div class="shared-price">$35.99</div></div><p class="desc">Korean barbecue sauce marinated thinly sliced beef with vegetables, clear noodles, and served with rice on the side.</p></article><article class="shared-card"><img src="assets/menu/spicy-pork.jpg" alt="Spicy Pork — photo from Ohana Korean Grill"><div class="shared-text"><h4>Spicy Pork</h4><div class="shared-price">$34.99</div></div><p class="desc">Stir-fried pork with spicy sauce and vegetables.</p></article><article class="shared-card"><div class="shared-mono" lang="ko" aria-hidden="true">순대복음</div><div class="shared-text"><h4>Sauteed Blood Sausage</h4><div class="shared-price">$27.99</div></div><p class="desc">Stir-fried blood sausage (clear noodle in pig intestines) with assorted vegetables- this dish comes with only one rice.</p></article></div>
+  <div class="group-note"><p>For tables 5 or more there will be a 20 percent tip gratuity.</p><a class="btn btn-navy" href="tel:+19796809911"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call (979) 680-9911</a></div>
+ </div>
+</section>
+
+<section class="section menu" id="menu" aria-labelledby="menu-title">
+ <div class="wrap">
+  <div class="section-head menu-head">
+   <div><span class="kicker">Ohana Korean Grill</span><h2 id="menu-title">The full menu</h2></div>
+   <div><p class="lead">Appetizers, noodles, grill and stir-fried dishes, soups, stews, and drinks.</p>
+   <p class="menu-note">Menu as published in September 2025. Please call to confirm current items and prices. <a href="assets/ohana-menu-2025-09.pdf">Open the original menu (PDF)</a>.</p></div>
+  </div>
+  <div class="favorite dark">
+   <img src="assets/wix-bimbimbap.jpg" alt="">
+   <div><span class="kicker">Dolsot Bibimbap</span><blockquote>“This dish right here on our menu has been our customers’ favorite for many years now.”</blockquote><p>— Ohana Korean Grill</p></div>
+  </div>
+  <nav class="cats" aria-label="Menu categories"><a href="#m-appetizer">Appetizer</a><a href="#m-noodles">Noodles</a><a href="#m-grill">Grill &amp; Stir-Fried</a><a href="#m-soups">Soups &amp; Stews</a><a href="#m-shared">Shared Dish</a><a href="#m-new">New Menu</a><a href="#m-drinks">Drinks</a></nav>
+  <div class="menu-cat" id="m-appetizer"><div class="cat-head"><h3>Appetizer</h3></div><div class="dishes"><article class="dish no-photo"><div class="dish-body"><div class="dish-top"><h4>Edamame</h4><span class="price">$6.99</span></div><span class="ko" lang="ko">에다마메</span><p class="desc">Steamed edamame with salt on the side.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/spicy-mandoo.jpg" alt="Spicy Mandoo — photo from Ohana Korean Grill"><span class="photo-label">Spicy Mandoo</span></div><div class="dish-body"><div class="dish-top"><h4>Fried Dumplings</h4></div><span class="ko" lang="ko">튀김만두</span><p class="desc">Deep fried vegetables dumplings.</p><ul class="variants" aria-label="Choices and prices"><li>Chicken <b>$9.99</b></li><li>Spicy Vegetable <b>$10.99</b></li></ul></div></article><article class="dish no-photo"><div class="dish-body"><div class="dish-top"><h4>Egg Roll (4pcs)</h4><span class="price">$9.99</span></div><span class="ko" lang="ko">치킨에그롤</span><p class="desc">Deep fried egg rolls with pork.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/shrimp-tempura.jpg" alt="Shrimp &amp; Vege Tempura — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Shrimp &amp; Vege Tempura</h4><span class="price">$12.99</span></div><span class="ko" lang="ko">새우튀김</span><p class="desc">Deep fried shrimp with deep fried carrots, broccoli, onion, and zucchini.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/seafood-pancake.jpg" alt="Seafood Pancake — photo from Ohana Korean Grill"><span class="photo-label">Seafood Pancake</span></div><div class="dish-body"><div class="dish-top"><h4>Korean Pancake</h4></div><span class="ko" lang="ko">파전</span><p class="desc">Flour-based pancake with onions, carrot, green onions, and meat of choice.</p><ul class="variants" aria-label="Choices and prices"><li>Vegetable <b>$15.99</b></li><li>Kimchi <b>$16.99</b></li><li>Seafood <b>$17.99</b></li></ul></div></article><article class="dish no-photo"><div class="dish-body"><div class="dish-top"><h4>Roasted Gizzard</h4><span class="price">$13.99</span></div><span class="ko" lang="ko">닭똥집볶음</span><p class="desc">Stir-fried chicken gizzard with vegetables that can be either spicy or regular.</p></div></article><article class="dish no-photo"><div class="dish-body"><div class="dish-top"><h4>Spicy Rice Cake</h4><span class="price">$17.99</span></div><span class="ko" lang="ko">떡볶이</span><p class="desc">Spicy rice cake with fishcake, assorted vegetable with egg.</p></div></article><article class="dish no-photo"><div class="dish-body"><div class="dish-top"><h4>Korean Orange Dish</h4><span class="price">$17.99</span></div><span class="ko" lang="ko">탕수육</span><p class="desc">Flour-fried chicken or pork with sweet &amp; sour sauce and vegetable.</p><ul class="variants" aria-label="Choices"><li>Choices: Pork, Chicken</li></ul></div></article><article class="dish no-photo"><div class="dish-body"><div class="dish-top"><h4>Hot Combo Sampler</h4><span class="price">$14.99</span></div><span class="ko" lang="ko">핫콤보</span><p class="desc">Fried chicken dumpling, spicy veggie dumpling and pork cutlet (Donkatsu).</p></div></article></div></div><div class="menu-cat" id="m-noodles"><div class="cat-head"><h3>Noodles</h3></div><div class="dishes"><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/naeng-myun.jpg" alt="Naeng Myun — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Naeng Myun</h4><span class="price">$15.99</span></div><span class="ko" lang="ko">냉면</span><p class="desc">Cold arrowroot noodles topped with half of a boiled egg, Korean brisket, sliced cucumbers topped with our homemade spicy sauce.</p><ul class="variants" aria-label="Choices"><li>Choices: Mool, Bibim</li></ul></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/shrimp-tempura-udon.jpg" alt="Shrimp Tempura Udon Soup — photo from Ohana Korean Grill"><span class="photo-label">Shrimp Tempura Udon Soup</span></div><div class="dish-body"><div class="dish-top"><h4>Udon Soup</h4></div><span class="ko" lang="ko">우동</span><p class="desc">Noodle soup with assorted vegetables in a hot stone bowl with a delicious dashi stock.</p><ul class="variants" aria-label="Choices and prices"><li>Vegetable <b>$13.99</b></li><li>Fishcake <b>$14.99</b></li><li>Shrimp Tempura <b>$14.99</b></li></ul></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/black-bean-noodles.jpg" alt="Black Bean Noodles — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Black Bean Noodles</h4><span class="price">$16.99</span></div><span class="ko" lang="ko">자장면</span><p class="desc">Noodles with stir fried black bean paste including pork, assorted vegetables and topped with sliced cucumbers and egg.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/champong.jpg" alt="Spicy Noodle Soup — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Spicy Noodle Soup</h4></div><span class="ko" lang="ko">짬뽕</span><p class="desc">Homemade spicy noodle soup with assorted vegetable and meat of choice.</p><ul class="variants" aria-label="Choices and prices"><li>Pork <b>$17.99</b></li><li>Seafood <b>$18.99</b></li></ul></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/korean-noodle-soup.jpg" alt="Korean Noodle Soup — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Korean Noodle Soup</h4><span class="price">$16.99</span></div><span class="ko" lang="ko">칼국수</span><p class="desc">Flat wheat noodle soup with assorted vegetable and meat of choice.</p><ul class="variants" aria-label="Choices"><li>Choices: Beef, Seafood</li></ul></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/seafood-udon.jpg" alt="Sauteed Seafood Udon — photo from Ohana Korean Grill"><span class="photo-label">Sauteed Seafood Udon</span></div><div class="dish-body"><div class="dish-top"><h4>Udon</h4></div><span class="ko" lang="ko">볶음우동</span><p class="desc">Stir fried noodle dish that can either be spicy or regular with the meat of choice.</p><ul class="variants" aria-label="Choices and prices"><li>Vegetable <b>$15.99</b></li><li>Chicken <b>$16.99</b></li><li>Seafood <b>$17.99</b></li><li>Calamari <b>$17.99</b></li><li>Bulgogi <b>$19.99</b></li></ul></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/ramen.jpg" alt="Ramen — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Ramen</h4></div><span class="ko" lang="ko">라면</span><p class="desc">Ramen dish with a spicy or regular beef broth with assorted vegetables and meat of choice.</p><ul class="variants" aria-label="Choices and prices"><li>Vegetable <b>$12.99</b></li><li>Beef <b>$13.99</b></li><li>Seafood <b>$14.99</b></li></ul></div></article></div></div><div class="menu-cat" id="m-grill"><div class="cat-head"><h3>Grill &amp; Stir-Fried</h3></div><div class="dishes"><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/bibimbap.jpg" alt="Bibimbap — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Bibimbap</h4></div><span class="ko" lang="ko">비빔밥</span><p class="desc">Rice topped with marinated vegetables and choice of meat.</p><ul class="variants" aria-label="Choices and prices"><li>Ground Beef <b>$15.99</b></li><li>Fried Tofu <b>$15.99</b></li><li>Bulgogi <b>$16.99</b></li></ul></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/wix-bimbimbap.jpg" alt="Dolsot Bibimbap — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Dolsot Bibimbap</h4></div><span class="ko" lang="ko">돌솥비빔밥</span><p class="desc">Rice topped with marinated vegetables and fried egg served in a sizzling hot stone bowl.</p><ul class="variants" aria-label="Choices and prices"><li>Ground Beef <b>$16.99</b></li><li>Fried Tofu <b>$16.99</b></li><li>Bulgogi <b>$17.99</b></li></ul></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/bulgogi-bibimbap.jpg" alt="Bulgogi Bibimbap — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Bulgogi Bibimbap</h4><span class="price">$17.99</span></div><span class="ko" lang="ko">불고기비빔밥</span><p class="desc">Korean barbecue sauce marinated sliced beef and vegetables over rice served in a sizzling stone bowl.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/spicy-calamari.jpg" alt="Spicy Calamari — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Spicy Calamari</h4><span class="price">$16.99</span></div><span class="ko" lang="ko">오징어볶음</span><p class="desc">Stir-fried calamari with spicy sauce and vegetables.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/spicy-seafood.jpg" alt="Spicy Seafood — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Spicy Seafood</h4><span class="price">$16.99</span></div><span class="ko" lang="ko">해물볶음</span><p class="desc">Stir-fried seafood combo including shrimps, squid, mussels and vegetables.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/spicy-pork-calamari.jpg" alt="Spicy Pork &amp; Calamari — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Spicy Pork &amp; Calamari</h4><span class="price">$17.99</span></div><span class="ko" lang="ko">오삼불고기</span><p class="desc">Stir-fried pork, calamari with spicy sauce and vegetables.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/spicy-pork.jpg" alt="Spicy Pork — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Spicy Pork</h4><span class="price">$16.99</span></div><span class="ko" lang="ko">제육볶음</span><p class="desc">Stir-fried pork with spicy sauce and vegetables.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/sauteed-bulgogi.jpg" alt="Sauteed Bulgogi — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Sauteed Bulgogi</h4><span class="price">$16.99</span></div><span class="ko" lang="ko">불고기볶음</span><p class="desc">Korean barbecue sauce marinated thinly sliced beef with vegetables, clear noodles, and served with rice on the side.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/sauteed-chicken.jpg" alt="Sauteed Chicken — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Sauteed Chicken</h4><span class="price">$16.99</span></div><span class="ko" lang="ko">닭볶음</span><p class="desc">Stir-fried chicken with vegetables served with rice on the side can be regular or spicy.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/mackerel.jpg" alt="Pan Fried Mackerel (2 pcs) — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Pan Fried Mackerel (2 pcs)</h4><span class="price">$17.99</span></div><span class="ko" lang="ko">고등어소금구이</span><p class="desc">Salted fried mackerel served with rice on the side.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/donkatsu.jpg" alt="Donkatsu (Pork Cutlets) — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Donkatsu (Pork Cutlets)</h4><span class="price">$16.99</span></div><span class="ko" lang="ko">돈까스</span><p class="desc">Breaded crispy deep fried pork cutlet with house special sauce.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/beef-bbq.jpg" alt="Beef BBQ — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Beef BBQ</h4><span class="price">$25.99</span></div><span class="ko" lang="ko">LA 갈비</span><p class="desc">Grilled prime beef cut in thin slices across the bones with onions, and rice on the side.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/kimchi-fried-rice.jpg" alt="Kimchi Fried Rice — photo from Ohana Korean Grill"><span class="photo-label">Kimchi Fried Rice</span></div><div class="dish-body"><div class="dish-top"><h4>Fried Rice</h4></div><span class="ko" lang="ko">볶음밥</span><p class="desc">Stir-fried rice mixed with vegetable with a fried egg on top with the meat of choice.</p><ul class="variants" aria-label="Choices and prices"><li>Vegetable <b>$15.99</b></li><li>Kimchi <b>$16.99</b></li><li>Chicken <b>$16.99</b></li><li>Shrimp <b>$17.99</b></li><li>Bulgogi <b>$19.99</b></li></ul></div></article></div></div><div class="menu-cat" id="m-soups"><div class="cat-head"><h3>Soups &amp; Stews</h3></div><div class="dishes"><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/tofu-stew.jpg" alt="Korean Tofu Stew — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Korean Tofu Stew</h4><span class="price">$14.99</span></div><span class="ko" lang="ko">순두부</span><p class="desc">Soft tofu stew with assorted vegetables, scallions, and egg.</p><ul class="variants" aria-label="Choices"><li>Choices: Vegetable, Oyster, Seaf, Kimchi, Pork</li></ul></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/miso-stew.jpg" alt="Korean Miso Stew — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Korean Miso Stew</h4><span class="price">$14.99</span></div><span class="ko" lang="ko">된장찌개</span><p class="desc">Soybean paste stew with tofu, zucchinis, onions, green onions, and radish.</p><ul class="variants" aria-label="Choices"><li>Choices: Pork, Seafood</li></ul></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/kimchi-stew.jpg" alt="Kimchi Stew — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Kimchi Stew</h4><span class="price">$14.99</span></div><span class="ko" lang="ko">김치찌개</span><p class="desc">Spicy stew with kimchi, pork, and tofu.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/galbi-hae-jang.jpg" alt="Galbi Hae Jang Guk — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Galbi Hae Jang Guk</h4><span class="price">$18.99</span></div><span class="ko" lang="ko">갈비우거지해장국</span><p class="desc">Spicy or regular beef broth with beef ribs, cabbage, and scallions.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/beef-rib-soup.jpg" alt="Beef Rib Soup — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Beef Rib Soup</h4><span class="price">$17.99</span></div><span class="ko" lang="ko">갈비탕</span><p class="desc">Prime beef broth with beef short rib, clear noodles and green onions.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/bulgogi-dukbegi.jpg" alt="Bulgogi Dukbegi Soup — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Bulgogi Dukbegi Soup</h4><span class="price">$15.99</span></div><span class="ko" lang="ko">불고기뚝배기</span><p class="desc">Korean barbeque sauce marinated thinly sliced beef with soup and clear noodles in a stone bowl.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/yuk-gae-jang.jpg" alt="Yuk Gae Jang — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Yuk Gae Jang</h4><span class="price">$16.99</span></div><span class="ko" lang="ko">육개장</span><p class="desc">Spicy broth with assorted vegetables, clear noodles and sliced beef.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/pork-head-soup.jpg" alt="Pork Head Soup — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Pork Head Soup</h4><span class="price">$15.99</span></div><span class="ko" lang="ko">돼지머리국밥</span><p class="desc">Boiled pork head broth soup with onions and pork head meat, (sauce on the side- red pepper sauce, shrimp flavoring).</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/ox-bone-soup.jpg" alt="Ox-Bone Soup — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Ox-Bone Soup</h4><span class="price">$16.99</span></div><span class="ko" lang="ko">설렁탕</span><p class="desc">Ox-bone broth with clear noodles and sliced beef (sauce on the side – red pepper sauce, salt &amp; pepper, and green onions).</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/soon-dae-guk.jpg" alt="Soon Dae Guk — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Soon Dae Guk</h4><span class="price">$16.99</span></div><span class="ko" lang="ko">순대국</span><p class="desc">Beef broth with pork head meat and blood sausage (sauce on the side – red pepper sauce, shrimp flavoring, and perilla flake).</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/dumpling-soup.jpg" alt="Dumpling Soup — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Dumpling Soup</h4><span class="price">$15.99</span></div><span class="ko" lang="ko">떡만두국</span><p class="desc">Rice cake with chicken dumpling soup accompanied by vegetables and egg.</p></div></article></div></div><div class="menu-cat" id="m-shared"><div class="cat-head"><h3>Shared Dish</h3></div><p class="menu-note" style="margin:-8px 0 16px">Share dishes feed up to 2 people per dish.</p><div class="dishes"><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/sauteed-bulgogi.jpg" alt="Sauteed Bulgogi — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Sauteed Bulgogi</h4><span class="price">$35.99</span></div><span class="ko" lang="ko">불고기볶음</span><p class="desc">Korean barbecue sauce marinated thinly sliced beef with vegetables, clear noodles, and served with rice on the side.</p></div></article><article class="dish has-photo"><div class="dish-img"><img src="assets/menu/spicy-pork.jpg" alt="Spicy Pork — photo from Ohana Korean Grill"></div><div class="dish-body"><div class="dish-top"><h4>Spicy Pork</h4><span class="price">$34.99</span></div><span class="ko" lang="ko">제육볶음</span><p class="desc">Stir-fried pork with spicy sauce and vegetables.</p></div></article><article class="dish no-photo"><div class="dish-body"><div class="dish-top"><h4>Sauteed Blood Sausage</h4><span class="price">$27.99</span></div><span class="ko" lang="ko">순대복음</span><p class="desc">Stir-fried blood sausage (clear noodle in pig intestines) with assorted vegetables- this dish comes with only one rice.</p></div></article></div></div><div class="menu-cat" id="m-new"><div class="cat-head"><h3>New Menu</h3></div><div class="dishes"><article class="dish no-photo"><div class="dish-body"><div class="dish-top"><h4>Korean Army Soup</h4><span class="price">$19.99</span></div><span class="ko" lang="ko">부대찌개</span><p class="desc">Spicy Korean stew with sausage, spam, kimchi, rice cake, ramen noodles, tofu, onions, green onions, cheese, and ground beef simmered in a rich, flavorful broth.</p></div></article><article class="dish no-photo"><div class="dish-body"><div class="dish-top"><h4>Spicy Braised Beef Ribs with Rice Cakes</h4><span class="price">$25.99</span></div><span class="ko" lang="ko">매운 소갈비와 떡</span><p class="desc">Tender spicy beef ribs with chewy rice cakes, onions, and green onions, simmered in a bold, savory sauce. Served with 6 pieces of meaty ribs for a hearty and flavorful dish.</p></div></article><article class="dish no-photo"><div class="dish-body"><div class="dish-top"><h4>Sauteed Bulgogi &amp; Calamari</h4><span class="price">$19.99</span></div><span class="ko" lang="ko">오불볶음</span><p class="desc">Spicy or regular Korean Barbecue sauce marinated thinly sliced beef with calamari and assorted vegetables.</p></div></article><article class="dish no-photo"><div class="dish-body"><div class="dish-top"><h4>Korean Ginseng Chicken Soup</h4><span class="price">$21.99</span></div><span class="ko" lang="ko">삼계탕</span><p class="desc">Whole young chicken simmered in a rich ginseng broth with glutinous rice, garlic, jujube, and assorted herbs.</p></div></article></div></div><div class="menu-cat" id="m-drinks"><div class="cat-head"><h3>Drinks</h3></div>
+<div class="drink-group">
+<div class="drink-panel"><h3>Soft drinks &amp; tea</h3><div class="drink-row"><div><strong>Soft Drinks</strong><p>Coca-Cola, Mountain Dew, Sprite, Diet Coke, Dr. Pepper</p></div><span class="price">$2.25</span></div><p class="drink-sub">Tea</p><div class="drink-row"><div><strong>Cinnamon Ginger Tea</strong></div><span class="price">$5.99</span></div><div class="drink-row"><div><strong>Honey Date Tea</strong></div><span class="price">$3.99</span></div><div class="drink-row"><div><strong>Honey Citrus Tea</strong></div><span class="price">$3.99</span></div><div class="drink-row"><div><strong>Honey Ginger Tea</strong></div><span class="price">$3.99</span></div><div class="drink-row"><div><strong>Green Tea</strong></div><span class="price">$3.99</span></div></div>
+<div class="drink-panel"><h3>Beer &amp; spirits</h3><div class="drink-row"><div><strong>Imported Beer</strong><p>Kirin, Kirin Light, Dos Equis, Ultra, Shiner Bock</p></div><span class="price">$6.00</span></div><p class="drink-sub">Spirits</p><div class="drink-row"><div><strong>Nigori</strong></div><span class="price">$20</span></div><div class="drink-row"><div><strong>Nigori Ginjo</strong></div><span class="price">$20</span></div><div class="drink-row"><div><strong>Chung-Ha</strong></div><span class="price">$15</span></div><div class="drink-row"><div><strong>Hakutsuru Superior Junmai Ginja</strong></div><span class="price">$20</span></div></div>
+<div class="drink-panel"><h3>Wine</h3><p class="drink-sub">Red Wine</p><div class="drink-row"><div><strong>Raspberry Wine</strong></div><span class="price">$20</span></div><div class="drink-row"><div><strong>Merlot</strong></div><span class="price">$12 / $34</span></div><div class="drink-row"><div><strong>Montes Cabernet Sauvignon</strong></div><span class="price">$15 / $37</span></div><div class="drink-row"><div><strong>Bolla Merlot</strong></div><span class="price">$12 / $34</span></div><div class="drink-row"><div><strong>Sutter Home Cabernet Sauvignon</strong></div><span class="price">$12 / $34</span></div><div class="drink-row"><div><strong>Bolla Pinot Noir</strong></div><span class="price">$12 / $34</span></div><p class="drink-sub">White Wine</p><div class="drink-row"><div><strong>Cupcake Moscato</strong></div><span class="price">$12 / $34</span></div><div class="drink-row"><div><strong>Cupcake Sparkling</strong></div><span class="price">$14</span></div><div class="drink-row"><div><strong>Kendall Jackson</strong></div><span class="price">$15 / $37</span></div><div class="drink-row"><div><strong>Clean Slate Riesling</strong></div><span class="price">$12 / $34</span></div><div class="drink-row"><div><strong>Messina Hoff Riesling</strong></div><span class="price">$12 / $34</span></div></div>
+</div></div>
+  <div class="menu-notes dark">
+   <h3>Good to know</h3>
+   <ul><li>Extra rice will be a 2 dollar charge.</li><li>For tables 5 or more there will be a 20 percent tip gratuity.</li></ul>
+   <a class="btn btn-gold" href="assets/ohana-menu-2025-09.pdf">View original menu PDF <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+ </div>
+</section>
+
+<section class="section story dark" id="story" aria-labelledby="story-title">
+ <div class="wrap story-grid">
+  <figure class="story-visual"><img src="assets/storefront.jpg" alt="Entrance of Ohana Korean Grill with its turquoise sign reading Ohana Korean Restaurant"><figcaption>Look for the Ohana sign.</figcaption></figure>
+  <div>
+   <span class="kicker">In the restaurant’s own words</span>
+   <h2 id="story-title">Our Culinary<br>Journey</h2>
+   <blockquote>
+    <p>Ohana Korean Grill is a one-of-a-kind culinary establishment with a menu inspired by the idea of simple and honest cooking. Starting in 2014, we developed a unique dining experience for all of our guests using fresh and sustainable ingredients—taking you on a culinary journey like no other.</p>
+    <p>From classic recipes to new-age kitchen adventures, each dish reflects our passion for high-quality food presented in a simple yet pleasing manner. Dive right in, and take a bite; join us today.</p>
+   </blockquote>
+   <p class="source">— <a href="https://ohanakoreangrill.wixsite.com/website/about">Ohana Korean Grill, About page</a></p>
+   <div class="placeholder"><b>PLACEHOLDER:</b> Family story, to be added only in the owner’s own words. None is published on the current website.</div>
+  </div>
+ </div>
+</section>
+
+<section class="section visit" id="visit" aria-labelledby="visit-title">
+ <div class="wrap">
+  <div class="section-head visit-head">
+   <div><span class="kicker">Dine in or take away</span><h2 id="visit-title">Come hungry.</h2></div>
+   <p class="lead">Find us at Park Place Plaza, Floor 1.</p>
+  </div>
+  <div class="visit-card dark">
+   <div class="visit-info">
+    <h3>Location</h3>
+    <address>Ohana Korean Grill<br>2501 Texas Ave S, Ste D-102<br>Park Place Plaza<br>College Station, TX 77840</address>
+    <div class="visit-actions">
+     <a class="btn btn-red" href="tel:+19796809911"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call (979) 680-9911</a>
+     <div class="two"><a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=Ohana+Korean+Grill%2C+2501+Texas+Ave+S%2C+College+Station%2C+TX+77840">Directions</a><a class="btn btn-line" href="https://www.google.com/maps?cid=14707613038503764377">View map</a></div>
+    </div>
+   </div>
+   <div class="visit-hours">
+    <h3>Hours</h3>
+    <table><caption>Dine In or Take Away · Lunch Breaks: 2 PM–5 PM</caption><tbody><tr data-day="Monday"><th scope="row">Monday</th><td><span class="pair"><span>11 AM – 2 PM</span><span>5 PM – 9 PM</span></span></td></tr><tr data-day="Tuesday"><th scope="row">Tuesday</th><td><span class="pair"><span>11 AM – 2 PM</span><span>5 PM – 9 PM</span></span></td></tr><tr data-day="Wednesday"><th scope="row">Wednesday</th><td><span class="pair"><span>11 AM – 2 PM</span><span>5 PM – 9 PM</span></span></td></tr><tr data-day="Thursday"><th scope="row">Thursday</th><td><span class="pair"><span>11 AM – 2 PM</span><span>5 PM – 9 PM</span></span></td></tr><tr data-day="Friday"><th scope="row">Friday</th><td><span class="pair"><span>11 AM – 2 PM</span><span>5 PM – 9 PM</span></span></td></tr><tr data-day="Saturday"><th scope="row">Saturday</th><td><span class="pair"><span>11 AM – 2 PM</span><span>5 PM – 9 PM</span></span></td></tr><tr data-day="Sunday"><th scope="row">Sunday</th><td><span>Closed</span></td></tr></tbody></table>
+    <p class="placeholder"><b>PLACEHOLDER:</b> Holiday hours have not been published. Call to confirm.</p>
+   </div>
+   <div class="map" role="region" aria-label="Map of Ohana Korean Grill">
+    <iframe title="Map of Ohana Korean Grill, College Station" src="https://www.google.com/maps?q=Ohana+Korean+Grill,+2501+Texas+Ave+S,+College+Station,+TX+77840&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <a class="map-caption" href="https://www.google.com/maps?cid=14707613038503764377"><span>Open in Google Maps</span><span class="map-attribution desk-attr">2501 Texas Ave S, Ste D-102</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="footer">
+ <div class="wrap">
+  <div class="footer-top"><div><img class="footer-logo" src="assets/ohana-logo-on-cream.jpg" width="200" height="180" alt=""><div class="footer-big" aria-hidden="true">Ohana</div></div><a href="#top">Back to top</a></div>
+  <div class="footer-grid">
+   <div><h2>Ohana Korean Grill</h2><p>Welcome &amp; Enjoy!</p></div>
+   <div><h2>Visit</h2><p><address>2501 Texas Ave S, Ste D-102<br>College Station, TX 77840</address><a href="tel:+19796809911">(979) 680-9911</a></p></div>
+   <div><h2>More</h2><p><a href="#menu">Full menu</a><br><a href="https://www.facebook.com/p/Ohana-Korean-Grill-100067915579430/">Facebook</a><br><a href="https://www.google.com/maps/dir/?api=1&destination=Ohana+Korean+Grill%2C+2501+Texas+Ave+S%2C+College+Station%2C+TX+77840">Get directions</a></p></div>
+  </div>
+  <div class="footer-bottom"><p>Mockup — content pending owner review</p><p>Photos used for this pitch require the owner’s approval before publication.</p></div>
+ </div>
+</footer>
+
+<script>
+document.querySelectorAll('.mobile-panel a').forEach(a=>a.addEventListener('click',()=>a.closest('details').removeAttribute('open')));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const d=document.querySelector('.mobile-nav');if(d.open){d.removeAttribute('open');d.querySelector('summary').focus();}}});
+const day=new Intl.DateTimeFormat('en-US',{weekday:'long',timeZone:'America/Chicago'}).format(new Date());
+document.querySelectorAll('tr[data-day]').forEach(r=>{if(r.dataset.day===day){r.classList.add('today');r.querySelector('th').setAttribute('aria-current','date');}});
+if('IntersectionObserver' in window){
+ const links=[...document.querySelectorAll('.cats a')];
+ const obs=new IntersectionObserver(entries=>{entries.forEach(en=>{if(en.isIntersecting){links.forEach(l=>{const on=l.getAttribute('href')==='#'+en.target.id;l.classList.toggle('active',on);if(on)l.setAttribute('aria-current','true');else l.removeAttribute('aria-current');});}});},{rootMargin:'-20% 0px -70% 0px'});
+ document.querySelectorAll('.menu-cat').forEach(s=>obs.observe(s));
+}
+</script>
+</body>
+</html>
